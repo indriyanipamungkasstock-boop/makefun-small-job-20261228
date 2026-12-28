@@ -21,7 +21,7 @@ ENTRY = (
     '2. "This address looks short. Add the house number and postcode and '
     "the parcel leaves today.\"\n"
     '3. "The payment stalled and your order is saved. Press retry and it '
-    "picks up where it stopped.\"\n"
+    "picks up right where it stopped.\"\n"
     "Lead: 88 - \"Hired. Ship the three lines as they stand.\"\n"
 )
 
